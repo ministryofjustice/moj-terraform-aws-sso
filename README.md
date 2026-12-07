@@ -4,6 +4,11 @@
 
 This Terraform module creates an Auth0 application and associated integrations to enable AWS SSO.
 
+The Auth0 Action uses the Node 22 runtime. Test runtime and production dependency
+versions must stay aligned with the Action configuration in `auth0.tf`. When
+upgrading the runtime or dependencies, test GitHub sign-in in a non-production
+tenant before applying the changes in production.
+
 ## Usage
 
 ```

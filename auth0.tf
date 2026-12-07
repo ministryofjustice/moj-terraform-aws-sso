@@ -99,7 +99,7 @@ resource "auth0_connection" "azure_entraid_connection" {
 # Auth0 actions
 resource "auth0_action" "allow_github_organisations" {
   name    = "Allow specific GitHub Organisations and map SAML attributes"
-  runtime = "node18"
+  runtime = "node22"
   deploy  = true
   code    = file("${path.module}/auth0-actions/allow-github-organisations-and-map-saml.js")
 
@@ -135,7 +135,7 @@ resource "auth0_action" "allow_github_organisations" {
 
   dependencies {
     name    = "@octokit/rest"
-    version = "20.0.2"
+    version = "22.0.1"
   }
 
   dependencies {

@@ -1,5 +1,5 @@
 jest.mock('auth0')
-jest.mock('@octokit/rest')
+jest.mock('@octokit/rest', () => ({ Octokit: jest.fn() }))
 const { ManagementClient: MockManagementClient } = require('auth0')
 const { Octokit: MockOctokit } = require('@octokit/rest')
 
