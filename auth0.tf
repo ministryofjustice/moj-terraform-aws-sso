@@ -21,8 +21,8 @@ resource "auth0_client" "saml" {
         "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress"
       ]
 
-      signature_algorithm           = "rsa-sha1"
-      digest_algorithm              = "sha1"
+      signature_algorithm           = "rsa-sha256"
+      digest_algorithm              = "sha256"
       lifetime_in_seconds           = 3600
       sign_response                 = false
       typed_attributes              = true
