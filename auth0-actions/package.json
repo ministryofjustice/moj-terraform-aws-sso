@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@octokit/rest": "22.0.1",
-    "auth0": "7.10.0"
+    "auth0": "7.11.0"
   },
   "devDependencies": {
     "jest": "30.5.2"
